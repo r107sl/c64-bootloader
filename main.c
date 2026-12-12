@@ -19,7 +19,7 @@
 #include "screen.h"
 #include "rbcp.h"
 
-#define REPEAT_DELAY 6                           // delay for scrolling (frames)
+#define REPEAT_DELAY 8                           // delay for scrolling (frames)
 
 static const char rbcp[1024] = { 0x00 };         // rbcp back-channel region
 
